@@ -5,13 +5,15 @@
 Extending the wheel of Anders, Foster-Greenwood, Garcia and Krawzik (arXiv:2508.06711v1, Example 5.12), we answer Question 7.5 (p. 21). For all positive integers r and k there is a k-connected simple four-colored bipartite graph of wild number 5r on which every run of Algorithm 5.10 selects 6r edges. Greedy choices restrict to the constituent wheels of a vertex amalgamation. Replacing vertices with complete bipartite graphs connected in each color preserves the optimum and all greedy runs up to projection.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25618029](https://doi.org/10.5281/zenodo.25618029)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25618028](https://doi.org/10.5281/zenodo.25618028)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap](https://mathesis-omega-research.apps.chrono-ai.fun/papers/anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Unbounded greedy error for wild numbers in highly connected bipartite graphs via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap?version=1
+Haobo Ma, Wenlin Zhang (2026). Unbounded greedy error for wild numbers in highly connected bipartite graphs via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik. Mathesis, version 1. https://doi.org/10.5281/zenodo.25618029
 
 ## Statement progress
 
