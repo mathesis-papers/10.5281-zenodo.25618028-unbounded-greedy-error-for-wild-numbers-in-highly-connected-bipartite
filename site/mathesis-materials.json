@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap"
+}

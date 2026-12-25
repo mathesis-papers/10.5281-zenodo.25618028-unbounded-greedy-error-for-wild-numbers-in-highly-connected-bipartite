@@ -1,0 +1,719 @@
+{
+  "schema_version": 1,
+  "graph": {
+    "vertices": 8,
+    "edge_order": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        6,
+        1
+      ],
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        6,
+        7,
+        1
+      ],
+      [
+        0,
+        5,
+        2
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        7,
+        2
+      ],
+      [
+        5,
+        6,
+        2
+      ],
+      [
+        2,
+        3,
+        3
+      ],
+      [
+        3,
+        4,
+        3
+      ]
+    ],
+    "colors": 4
+  },
+  "scope": "All edge subsets for the optimum; all reachable greedy states and all tied choices for the wheel.",
+  "edge_subsets": 16384,
+  "color_connecting_subsets": 5956,
+  "component_counts_crosschecked": 65536,
+  "minimum_wild_number": 5,
+  "optimal_edges": [
+    1,
+    5,
+    8,
+    9,
+    11
+  ],
+  "initial_components": [
+    5,
+    4,
+    3,
+    6
+  ],
+  "reachable_greedy_states": 34,
+  "terminal_greedy_states": 24,
+  "greedy_transitions": 38,
+  "greedy_output_sizes": [
+    6
+  ],
+  "states_by_size": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 4,
+    "6": 24
+  },
+  "states": [
+    {
+      "wild_edges": [],
+      "terminal": false,
+      "maximum_dip": 3,
+      "potential": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "choices": [
+        10
+      ]
+    },
+    {
+      "wild_edges": [
+        10
+      ],
+      "terminal": false,
+      "maximum_dip": 3,
+      "potential": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "choices": [
+        12
+      ]
+    },
+    {
+      "wild_edges": [
+        10,
+        12
+      ],
+      "terminal": false,
+      "maximum_dip": 3,
+      "potential": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "choices": [
+        5,
+        11
+      ]
+    },
+    {
+      "wild_edges": [
+        5,
+        10,
+        12
+      ],
+      "terminal": false,
+      "maximum_dip": 3,
+      "potential": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choices": [
+        11
+      ]
+    },
+    {
+      "wild_edges": [
+        10,
+        11,
+        12
+      ],
+      "terminal": false,
+      "maximum_dip": 3,
+      "potential": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choices": [
+        5
+      ]
+    },
+    {
+      "wild_edges": [
+        5,
+        10,
+        11,
+        12
+      ],
+      "terminal": false,
+      "maximum_dip": 1,
+      "potential": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choices": [
+        0,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "wild_edges": [
+        0,
+        5,
+        10,
+        11,
+        12
+      ],
+      "terminal": false,
+      "maximum_dip": 1,
+      "potential": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "wild_edges": [
+        5,
+        6,
+        10,
+        11,
+        12
+      ],
+      "terminal": false,
+      "maximum_dip": 1,
+      "potential": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "wild_edges": [
+        5,
+        8,
+        10,
+        11,
+        12
+      ],
+      "terminal": false,
+      "maximum_dip": 1,
+      "potential": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "wild_edges": [
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "terminal": false,
+      "maximum_dip": 1,
+      "potential": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "wild_edges": [
+        0,
+        1,
+        5,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        0,
+        2,
+        5,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        0,
+        3,
+        5,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        0,
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        0,
+        5,
+        6,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        0,
+        5,
+        7,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        0,
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        1,
+        5,
+        6,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        1,
+        5,
+        8,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        1,
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        2,
+        5,
+        6,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        2,
+        5,
+        8,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        2,
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        3,
+        5,
+        6,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        3,
+        5,
+        8,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        3,
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        4,
+        5,
+        6,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        4,
+        5,
+        8,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        4,
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        5,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        5,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        5,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    },
+    {
+      "wild_edges": [
+        5,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "terminal": true
+    }
+  ],
+  "bipartite_checks": [
+    {
+      "s": 8,
+      "vertices": 128,
+      "edges": 624,
+      "states": 34,
+      "bridge_candidates": 1087,
+      "representatives": "one lift per reachable wheel state"
+    },
+    {
+      "s": 9,
+      "vertices": 144,
+      "edges": 774,
+      "states": 34,
+      "bridge_candidates": 1227,
+      "representatives": "one lift per reachable wheel state"
+    }
+  ],
+  "amalgam_component_checks": {
+    "copies": [
+      1,
+      2,
+      3
+    ],
+    "local_masks": [
+      "empty",
+      "optimal",
+      "all"
+    ],
+    "color_identities": 156
+  }
+}

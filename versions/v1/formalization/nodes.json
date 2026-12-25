@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "bfedd049bd3f4cbb692b2cb5d68867e519655a19",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/bfedd049bd3f4cbb692b2cb5d68867e519655a19/D5/S3/Combinatorics/EdgeLabeling/WildNumber/Result.lean"
+      },
+      "lineage": "collected:anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap:s1",
+      "macros": {
+        "\\sort": "\\operatorname{sort}",
+        "\\wld": "\\operatorname{wld}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap",
+      "scope": "in_scope",
+      "statement": "For integers $r,k\\ge1$, put $s=\\max\\{8,k\\}$. There exists a finite\nsimple bipartite graph on $2s(7r+1)$ vertices, connected after the\ndeletion of any fewer than $k$ vertices, with a surjective edge coloring\nin four colors, for which the minimum size of a color-connecting wild\nset is $5r$ and every output of Algorithm~5.10 has size $6r$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded greedy error for wild numbers in highly connected bipartite graphs via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik",
+      "toolchain": null,
+      "version": 1,
+      "work": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "bfedd049bd3f4cbb692b2cb5d68867e519655a19",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/bfedd049bd3f4cbb692b2cb5d68867e519655a19/D5/S3/Combinatorics/EdgeLabeling/WildNumber/Result.lean"
+      },
+      "lineage": "collected:anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap:s2",
+      "macros": {
+        "\\sort": "\\operatorname{sort}",
+        "\\wld": "\\operatorname{wld}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap",
+      "scope": "in_scope",
+      "statement": "Let $B$ be a union of finitely many connected simple graphs $B_j$\nwith a common finite palette, meeting just at one vertex and otherwise\nvertex-disjoint. The subsequence selected in each $B_j$ by a run of\nAlgorithm~5.10 on $B$ is\na greedy run on $B_j$. When the global run terminates, each of these\nlocal runs has terminated.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded greedy error for wild numbers in highly connected bipartite graphs via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik",
+      "toolchain": null,
+      "version": 1,
+      "work": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap:1:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "bfedd049bd3f4cbb692b2cb5d68867e519655a19",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/bfedd049bd3f4cbb692b2cb5d68867e519655a19/D5/S3/Combinatorics/EdgeLabeling/WildNumber/Result.lean"
+      },
+      "lineage": "collected:anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap:s3",
+      "macros": {
+        "\\sort": "\\operatorname{sort}",
+        "\\wld": "\\operatorname{wld}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap",
+      "scope": "in_scope",
+      "statement": "For a finite connected simple graph $G$ with $q\\ge1$ colors and\n$s\\ge2q$, the replacement by copies of $K_{s,s}$ with one matching of\nsize $s$ per old edge described above gives a simple bipartite graph\n$F$ of vertex connectivity at least $s$. Its wild number equals that\nof $G$. Projecting each selected matching edge to its old edge maps\nthe runs of Algorithm~5.10 on $F$ onto those on $G$, preserving length.\nEach run on $G$ lifts with any choice of a representative per selection.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded greedy error for wild numbers in highly connected bipartite graphs via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik",
+      "toolchain": null,
+      "version": 1,
+      "work": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap"
+    }
+  ]
+}

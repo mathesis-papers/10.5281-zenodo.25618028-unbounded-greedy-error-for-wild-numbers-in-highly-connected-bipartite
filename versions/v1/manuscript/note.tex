@@ -1,0 +1,347 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Unbounded greedy error for wild numbers in highly connected bipartite graphs via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Edge-colored graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareMathOperator{\wld}{wld}
+\DeclareMathOperator{\sort}{sort}
+\title{Unbounded greedy error for wild numbers\\
+in highly connected bipartite graphs\\
+\large via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\emergencystretch=3em
+By extending the wheel of Anders, Foster-Greenwood, Garcia and Krawzik
+(arXiv:2508.06711v1, Example~5.12), we answer their Question~7.5
+(p.~21) with unbounded additive error even on bipartite graphs of
+arbitrarily high vertex connectivity. For every pair of positive integers
+$r,k$, we construct a simple $k$-connected four-colored bipartite graph
+with wild number $5r$ on which every run of Algorithm~5.10 selects $6r$
+edges. We first join wheels at their centers. Replacing each vertex by
+a complete bipartite graph connected in every color then preserves the
+optimum and every greedy choice up to projection.
+\end{abstract}
+
+\section{The greedy error}
+Anders, Foster-Greenwood, Garcia and Krawzik pose the following question
+\cite[Question~7.5, p.~21]{AFGK}.
+\begin{quote}
+\emph{How far off can Algorithm 5.10 be from the actual wild number?
+Is it ever off by more than one? or two?\ldots}
+\end{quote}
+Every positive integer occurs as the error, even if all ties are
+resolved as favorably as possible. We start from their example of error
+one \cite[Example~5.12, pp.~17--18]{AFGK}. Joining copies at one vertex
+adds the optima by \cite[Proposition~3.4, p.~7]{AFGK}. To add the greedy
+errors we must also control the algorithm's look ahead. The same
+comparison of sorted lists will then let us remove the dependence on
+a separating vertex.
+
+Dawkins, Nappo, Tong and Zimbizi give upper bounds on the error for
+minimum proper colorings of complete graphs and lower bounds conditional
+on selecting an entire color class
+\cite[Theorem~3.29 and Corollary~3.30, pp.~13--14]{DNTZ}.
+Here the colorings need not be proper, and we keep the palette fixed.
+
+Let $G=(V,E)$ be a finite connected simple graph, with a surjective coloring
+$\gamma:E\to C$ into a finite set $C$ of colors. Write
+$E_c=\gamma^{-1}(c)$ and
+$G_c^W=(V,E_c\cup W)$ for $W\subseteq E$. As in
+\cite[Section~1]{AFGK}, $W$ is \emph{color-connecting} if each $G_c^W$ is
+connected, and $\wld(G)$ is the minimum cardinality of such a set.
+Here the coloring is part of the notation $G$.
+
+If $\kappa$ denotes the number of connected components, the dip of an edge
+at state $W$ is
+\[
+ \delta_W(e)=\sum_{c\in C}
+  \bigl(\kappa(G_c^W)-\kappa(G_c^{W\cup\{e\}})\bigr).
+\]
+Its potential $P_W(e)$ is the nonincreasing list
+$\sort_{\downarrow}(\delta_{W\cup\{e\}}(f):f\in E)$.
+The list retains every original edge, including edges whose dip is zero;
+this is the convention illustrated in \cite[Example~5.9, p.~15]{AFGK}.
+Algorithm~5.10 of \cite[p.~15]{AFGK} starts at $W=\varnothing$ and, until $W$ is
+color-connecting, chooses an unselected edge maximizing first
+$\delta_W(e)$ and then $P_W(e)$ lexicographically. Any remaining tie may
+be resolved arbitrarily. This formulation uses color components on the
+original vertex set instead of contracting $W$; the component counts are
+the same in the two descriptions.
+
+\begin{theorem}\label{thm:main}
+For integers $r,k\ge1$, put $s=\max\{8,k\}$. There exists a finite
+simple bipartite graph on $2s(7r+1)$ vertices, connected after the
+deletion of any fewer than $k$ vertices, with a surjective edge coloring
+in four colors, for which the minimum size of a color-connecting wild
+set is $5r$ and every output of Algorithm~5.10 has size $6r$.
+\end{theorem}
+
+Thus the additive error is $r$ and the ratio of the output size to
+the minimum is $6/5$. We prove the theorem in two steps.
+
+\section{Greedy choices separate at an articulation vertex}
+We give the decomposition argument for connected graphs
+$B_1,\ldots,B_r$ with the same color set $C$, meeting only in one common
+vertex $o$. Let $B$ be their union. Every edge belongs to exactly one
+$B_j$. For a state $W\subseteq E(B)$ write $W_j=W\cap E(B_j)$.
+
+For any color $c$, the components containing $o$ in the graphs
+$(B_j)_c^{W_j}$ merge into one component, while their other components
+remain disjoint. Therefore
+\begin{equation}\label{eq:components}
+ \kappa(B_c^W)-1
+ =\sum_{j=1}^r\bigl(\kappa((B_j)_c^{W_j})-1\bigr).
+\end{equation}
+In particular, $W$ is color-connecting exactly when each $W_j$ is
+color-connecting in $B_j$. Minimizing $\sum_j|W_j|$ yields the cited
+wild-number additivity formula.
+
+\begin{lemma}\label{lem:restriction}
+Let $B$ be a union of finitely many connected simple graphs $B_j$
+with a common finite palette, meeting just at one vertex and otherwise
+vertex-disjoint. The subsequence selected in each $B_j$ by a run of
+Algorithm~5.10 on $B$ is
+a greedy run on $B_j$. When the global run terminates, each of these
+local runs has terminated.
+\end{lemma}
+\begin{proof}
+For $e\in E(B_j)$, adding $e$ changes only the $j$th summand of
+\eqref{eq:components}. Hence its global dip equals its dip in $B_j$ at
+$W_j$. Also, the dips of edges in other copies do not change upon adding
+$e$. Thus, as multisets, its global potential is its local potential
+together with a common multiset $Q$ of dips from all the other graphs.
+
+For two nonincreasing lists of equal length, adjoining and sorting a
+common multiset preserves their lexicographic comparison, including
+equality. Indeed, if their multiplicities differ, take the largest value
+at which the multiplicities differ. After all larger entries agree,
+the list with more copies of that value is lexicographically greater.
+Adding the same multiplicities changes neither this value nor that
+comparison. If no multiplicities differ, both lists agree.
+
+Suppose the global algorithm selects $e\in E(B_j)$. No unselected edge
+of $B_j$ can have a larger local dip, because its global dip would also
+be larger. Among those with the same dip, none can have greater local
+potential, by the common-multiset comparison just proved. Thus $e$
+satisfies the local greedy rule.
+
+There is an edge with positive dip whenever the global state is not
+color-connecting: take a disconnected $B_c^W$ and an edge of the connected
+graph $B$ crossing two of its components. Consequently the selected
+edge has positive dip. A local color-connecting state has dip zero for
+every edge, so the global algorithm cannot select an edge from a
+completed local run. Finally, \eqref{eq:components} says that global
+termination is equivalent to termination of every local run.
+\end{proof}
+
+The same positive-dip observation proves that every run terminates:
+the nonnegative integer $\sum_c(\kappa(B_c^W)-1)$ strictly decreases at
+each step. In particular the output assertion is not vacuous.
+
+\section{The wheel, including all ties}
+Let $H$ be the wheel on vertices $0,1,\ldots,7$, with center $0$ and
+four color classes
+\begin{align*}
+ E_0&=\{01,03,04\},&
+ E_1&=\{02,06,45,67\},\\
+ E_2&=\{05,07,12,17,56\},&
+ E_3&=\{23,34\}.
+\end{align*}
+Here $uv$ denotes the undirected edge $\{u,v\}$. This is exactly
+\cite[Example~5.12, pp.~17--18]{AFGK}. For $r\geq1$, let $H^{\vee r}$ be
+the graph obtained from $r$ disjoint copies of $H$ by identifying all their
+vertices labeled $0$ and keeping the same four colors in every copy.
+No other vertices are identified. The graph is simple and connected,
+its coloring is surjective, and it has $7r+1$ vertices and $14r$ edges.
+
+The color-$3$ subgraph of $H$ has six components. Adding a wild edge
+reduces that number by at most one, so $\wld(H)\geq5$. The set
+\[
+ O=\{03,07,12,45,56\}
+\]
+makes every color subgraph connected, as is checked directly from the
+four edge lists. Hence $\wld(H)=5$, recovering the value in
+\cite[Example~5.12]{AFGK}.
+
+For completeness we specify all greedy possibilities, not just the one
+trajectory displayed in that example. Number the edges in this order:
+\[
+\begin{array}{c|rrrrrrrrrrrrrr}
+ i&0&1&2&3&4&5&6&7&8&9&10&11&12&13\\ \hline
+ e_i&01&03&04&02&06&45&67&05&07&12&17&56&23&34
+\end{array}
+\]
+For a set of indices $S$, put $W(S)=\{e_i:i\in S\}$. Table~\ref{tab:steps}
+lists every nonterminal reachable state and every edge index allowed by
+both stages of the greedy rule. In the table $A=\{5,10,11,12\}$.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+State $S$ & Maximum dip & Allowed next indices\\
+\midrule
+$\varnothing$&3&$10$\\
+$\{10\}$&3&$12$\\
+$\{10,12\}$&3&$5,11$\\
+$\{5,10,12\}$&3&$11$\\
+$\{10,11,12\}$&3&$5$\\
+$A$&1&$0,6,8,9$\\
+$A\cup\{0\}$&1&$1,2,3,4,6,7,9$\\
+$A\cup\{6\}$&1&$0,1,2,3,4,7,8$\\
+$A\cup\{8\}$&1&$1,2,3,4,6,7,9$\\
+$A\cup\{9\}$&1&$0,1,2,3,4,7,8$\\
+\bottomrule
+\end{tabular}
+\caption{Complete greedy transitions before termination for $H$.}
+\label{tab:steps}
+\end{table}
+
+Here is an exact way to check the finite table. For each of the $2^{14}$
+subsets $S$ and each of the four colors, find the components of the graph
+with edges $W(S)\cup E_c$. For each missing index $i$, subtract the four
+component counts at $S\cup\{i\}$ from those at $S$, then add to obtain
+$\delta_{W(S)}(e_i)$. To form the potential at $i$, sort the fourteen dips
+at $S\cup\{i\}$ in nonincreasing order. Retain exactly the lexicographic
+maxima of the pairs (dip, potential). Starting with the empty state and
+repeating this operation yields exactly the ten rows of
+Table~\ref{tab:steps} before termination. Each successor of a five-edge
+state in the table is color-connecting; all earlier states are not.
+This procedure involves integer arithmetic and connected components
+only, and is implemented by the accompanying \texttt{verify.py}.
+The reachable states and maximizing potentials are in \texttt{verification.json}.
+It follows, with every tie included, that every greedy output on $H$
+has six edges.
+
+By Proposition~3.4 of \cite{AFGK}, the graph $H^{\vee r}$ has wild
+number $5r$. Lemma~\ref{lem:restriction} and Table~\ref{tab:steps}
+give exactly six selections in each copy, hence $6r$ in total.
+
+\section{Preserving greedy choices in a bipartite graph}
+Let $G$ be a finite connected simple graph whose edges use the colors
+$0,\ldots,q-1$, where $q\ge1$. Fix an ordering of the vertices and an
+integer $s\ge2q$. Replace each vertex $v$ by a copy of $K_{s,s}$ with
+left vertices $L_v(i)$ and right vertices $R_v(i)$ indexed by integers
+modulo $s$. For each $c=0,\ldots,q-1$ give color $c$ to the edges
+\[
+ L_v(i)R_v(i+2c),\qquad L_v(i)R_v(i+2c+1)
+ \quad (i\bmod s).
+\]
+The $2q$ shifts are distinct. Color all remaining internal edges zero.
+Each color connects the whole copy, since a walk using the second shift
+and then the first in reverse takes $L_v(i)$ to $L_v(i+1)$, and every
+right vertex has a neighbor of that color.
+
+For each old edge $uv$ with $u<v$, add the $s$ edges $L_u(i)R_v(i)$
+of its original color. Call the resulting graph $F$. For a set $T$ of
+edges of $F$, let $\pi T$ consist of the old edges represented among
+its edges between copies. Thus $\pi$ discards internal edges and counts
+each represented edge once.
+
+\begin{lemma}\label{lem:lift}
+For a finite connected simple graph $G$ with $q\ge1$ colors and
+$s\ge2q$, the replacement by copies of $K_{s,s}$ with one matching of
+size $s$ per old edge described above gives a simple bipartite graph
+$F$ of vertex connectivity at least $s$. Its wild number equals that
+of $G$. Projecting each selected matching edge to its old edge maps
+the runs of Algorithm~5.10 on $F$ onto those on $G$, preserving length.
+Each run on $G$ lifts with any choice of a representative per selection.
+\end{lemma}
+\begin{proof}
+Every edge goes from left to right, and no pair occurs twice. Deleting
+fewer than $s$ vertices leaves each copy connected with both parts
+nonempty and leaves an edge of each matching. Connectivity follows
+from that of $G$.
+
+For every color $c$ and every $T\subseteq E(F)$ we have
+\[
+ \kappa(F_c^T)=\kappa(G_c^{\pi T}).
+\]
+Indeed, each copy is connected in color $c$. Contracting the copies
+therefore preserves the component count, and the surviving adjacencies
+are exactly those of $G_c^{\pi T}$. Projection takes feasible sets to
+feasible sets without increasing size. Conversely, choosing one
+representative per edge of a feasible set in $G$ gives a feasible set
+of equal size in $F$. This proves equality of the minima.
+
+The identity also shows that every internal edge has dip zero and
+every representative of an old edge has that edge's dip at $\pi T$.
+In particular a second selection from the same matching would have
+dip zero. At a nonterminal state the maximum dip is positive, so
+neither kind of redundant move occurs.
+
+After any candidate matching edge is added, the potential consists
+of $s$ copies of every entry of the old potential, together with
+$s^2|V(G)|$ additional zeros, all sorted. At the largest value where
+two multiplicities differ, the difference is multiplied by $s$.
+Consequently strict comparisons and ties are both preserved.
+The maximizing edges are precisely all representatives of the old
+maximizers. Starting with empty sets, induction gives both assertions
+about runs, since the component identity also detects termination.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Apply Lemma~\ref{lem:lift} to the $7r+1$ vertices of $H^{\vee r}$ with
+$q=4$ and $s=\max\{8,k\}$. Each vertex contributes $2s$ vertices.
+The four colors all occur, and the wild number and the common output
+size remain $5r$ and $6r$, respectively.
+\end{proof}
+
+\section{Verification}
+\raggedright
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/bfedd049bd3f4cbb692b2cb5d68867e519655a19/D5/S3/Combinatorics/EdgeLabeling/WildNumber/Result.lean}{\texttt{Result.result}}
+states that for every $r\geq1$ there is a finite connected simple graph
+with a surjective coloring into four colors, wild number $5r$, at least
+one greedy output, and every greedy output of size $6r$.
+The construction-specific
+\href{https://github.com/the-omega-institute/trureturing/blob/bfedd049bd3f4cbb692b2cb5d68867e519655a19/D5/S3/Combinatorics/EdgeLabeling/WildNumber/AmalgamWild.lean}{\texttt{AmalgamWild.amplify}}
+states the corresponding amplification for a rooted graph with wild
+number $a$ and all greedy outputs of size $b$.
+The wheel witness, lower bound and output size are given by
+\href{https://github.com/the-omega-institute/trureturing/blob/bfedd049bd3f4cbb692b2cb5d68867e519655a19/D5/S3/Combinatorics/EdgeLabeling/WildNumber/WheelCertificate.lean}{\texttt{O\_color\_connecting},
+\texttt{color\_connecting\_card\_ge\_five}, and \texttt{all\_outputs\_six}}.
+The comparison under common multiset addition is
+\href{https://github.com/the-omega-institute/trureturing/blob/bfedd049bd3f4cbb692b2cb5d68867e519655a19/D5/S3/Combinatorics/EdgeLabeling/WildNumber/MultisetLex.lean}{\texttt{sort\_add\_lex\_iff}}.
+The written Lemma~\ref{lem:restriction} allows summands of different
+orders. The bipartite replacement and Theorem~\ref{thm:main} are written
+proofs. The finite calculation checks the wheel and illustrates the
+replacement for $s=8,9$.
+
+\begin{thebibliography}{9}
+\bibitem{AFGK}
+K. Anders, B. Foster-Greenwood, R. Garcia and N. Krawzik,
+\emph{The wild number of an edge-colored graph},
+arXiv:2508.06711v1 (2025),
+\href{https://arxiv.org/abs/2508.06711v1}{arxiv.org/abs/2508.06711v1}.
+
+\bibitem{DNTZ}
+A. Dawkins, A. Nappo, J. Tong and C. Zimbizi,
+\emph{Wild number for spanning trees in complete and complete bipartite graphs},
+arXiv:2610.22142v1 (2026),
+\href{https://arxiv.org/abs/2610.22142v1}{arxiv.org/abs/2610.22142v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

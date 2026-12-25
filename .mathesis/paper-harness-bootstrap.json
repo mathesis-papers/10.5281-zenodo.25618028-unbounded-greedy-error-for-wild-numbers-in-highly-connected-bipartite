@@ -1,0 +1,56 @@
+{
+  "harness_revision": "766fcbd2202f6e90c293e60238fffcee10d1747e",
+  "initial_files": {
+    ".github/workflows/paper-proof.yml": {
+      "mode": "100644",
+      "sha256": "e646e419ac66be8a465bd549d9106f900b0986e5559f01e4dd3c1bcbb82ab519"
+    },
+    ".github/workflows/paper-publish.yml": {
+      "mode": "100644",
+      "sha256": "a9ed3cb8e578febc523ccded0034eed6aa4fe6aca9251c2c6480e07e29a4cc76"
+    },
+    "lean/.gitignore": {
+      "mode": "100644",
+      "sha256": "a69e5dd24957c94585eb2805f2354cf6ad466526891d8b5cfd2c07a2b75fd9b2"
+    },
+    "lean/PROOF_SUBMISSION.md": {
+      "mode": "100644",
+      "sha256": "4265dc7627e2d8ed8579b169e55a9acf48f7b7c9170b04448807aca3ff337408"
+    },
+    "lean/PROPOSITION.md": {
+      "mode": "100644",
+      "sha256": "2623c4020d1a73ff67f167aa7faa519804ecfe6a31db0834673bc4ae67ea3711"
+    },
+    "lean/README.md": {
+      "mode": "100644",
+      "sha256": "15ff1a123e6653e7bfd95ec0a206fdaf80130a3d558b2898b1accedc3637fe05"
+    },
+    "lean/environment/lake-manifest.json": {
+      "mode": "100644",
+      "sha256": "1bb9bfa56d042f2064d7a53a80f643e9cb1c9104bc1447a26153c267179922ed"
+    },
+    "lean/environment/lakefile.toml": {
+      "mode": "100644",
+      "sha256": "955328a13ab3502ad02eae34a5944807286d2cf003a6ae4b4930823759a7f39b"
+    },
+    "lean/environment/lean-toolchain": {
+      "mode": "100644",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "lean/targets.json": {
+      "mode": "100644",
+      "sha256": "80f0917124839dd3bdc2b8050e6984aec393527fd7c1039f8d328af163d0b7dc"
+    }
+  },
+  "manuscript": {
+    "repository": "mathesis-papers/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite",
+    "sha256": {
+      "pdf": "55a114cdb516288fbb39446e001b0401c20560dcbbe9815ea59dc7aab8e8ed81",
+      "source": "67ce9df483db8d16baf56712e88ee68ad26483d909d632ccc7e71cf55d161ea3"
+    },
+    "version": 1,
+    "work": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap"
+  },
+  "profile": "mathlib",
+  "schema": "mathesis.paper-harness-bootstrap.v1"
+}

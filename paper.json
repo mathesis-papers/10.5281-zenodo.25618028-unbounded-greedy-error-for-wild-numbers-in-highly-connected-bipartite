@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 73181,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "55a114cdb516288fbb39446e001b0401c20560dcbbe9815ea59dc7aab8e8ed81",
+      "sha256": "55a114cdb516288fbb39446e001b0401c20560dcbbe9815ea59dc7aab8e8ed81"
+    },
+    "source": {
+      "bytes": 12801,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "67ce9df483db8d16baf56712e88ee68ad26483d909d632ccc7e71cf55d161ea3",
+      "sha256": "67ce9df483db8d16baf56712e88ee68ad26483d909d632ccc7e71cf55d161ea3"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending the wheel of Anders, Foster-Greenwood, Garcia and Krawzik (arXiv:2508.06711v1, Example 5.12), we answer Question 7.5 (p. 21). For all positive integers r and k there is a k-connected simple four-colored bipartite graph of wild number 5r on which every run of Algorithm 5.10 selects 6r edges. Greedy choices restrict to the constituent wheels of a vertex amalgamation. Replacing vertices with complete bipartite graphs connected in each color preserves the optimum and all greedy runs up to projection.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "bfedd049bd3f4cbb692b2cb5d68867e519655a19",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/bfedd049bd3f4cbb692b2cb5d68867e519655a19/D5/S3/Combinatorics/EdgeLabeling/WildNumber/Result.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 73181,
+      "sha256": "55a114cdb516288fbb39446e001b0401c20560dcbbe9815ea59dc7aab8e8ed81",
+      "url": "/api/v1/collected-papers/anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-25T01:17:51.146137132Z",
+    "record": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap",
+    "repository_name": "10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite",
+    "source": {
+      "bytes": 12801,
+      "sha256": "67ce9df483db8d16baf56712e88ee68ad26483d909d632ccc7e71cf55d161ea3",
+      "url": "/api/v1/collected-papers/anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap/files/source?version=1"
+    },
+    "title": "Unbounded greedy error for wild numbers in highly connected bipartite graphs via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-25T01:17:51.146137132Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap"
+  }
+}
